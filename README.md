@@ -57,7 +57,7 @@ I'm a **B.Tech graduate in Artificial Intelligence & Data Science** who learns b
 ```python
 class GokulM:
     roles       = ["AI/ML Engineer", "Data Scientist", "Generative AI Engineer"]
-    core_stack  = ["Python", "SQL", "TensorFlow", "LangChain", "CrewAI"]
+    core_stack  = ["Python", "SQL", "Scikit-learn", "TensorFlow", "RAG", "LangChain", "CrewAI"]
     status      = "Open to full-time opportunities"
 
     def motto(self):
@@ -72,6 +72,16 @@ class GokulM:
 <tr>
 <td width="50%" valign="top">
 
+### 📚 AI/ML Interview Assistant
+**RAG-based interview prep chatbot**
+
+Answers technical questions using an interview-prep PDF, with chat and mock interview modes, Google or email login and saved chat history.
+
+`Groq` `FAISS` `Sentence Transformers` `MongoDB Atlas` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
 ### 📦 SupplyMind
 **Multi-agent supply chain system** · *Team project*
 
@@ -80,6 +90,8 @@ Covers demand forecasting, stock monitoring, supplier quotes, purchase orders an
 `CrewAI` `LangChain` `Groq` `Streamlit`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎓 Job Placement Prediction
@@ -88,20 +100,6 @@ Covers demand forecasting, stock monitoring, supplier quotes, purchase orders an
 Compares three classifiers. The selected Random Forest scored **86.05% accuracy**, **90.32% F1** and **0.93 ROC-AUC**.
 
 `Scikit-learn` `Streamlit` `Joblib` `Docker`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📚 AI/ML Interview Assistant
-**RAG-based interview prep chatbot**
-
-Answers technical questions using an interview-prep PDF, with chat and mock interview modes, Google or email login and saved chat history.
-
-`Groq` `FAISS` `Sentence Transformers` `MongoDB Atlas` `Streamlit`
-
-[**Live Demo →**](https://rag-ai-ml-interview-chatbot-27ffo56czmxcgwtezpunrx.streamlit.app/) &nbsp;|&nbsp; [**Code →**](https://github.com/Gokulm29/rag-ai-ml-interview-chatbot)
 
 </td>
 <td width="50%" valign="top">
@@ -249,8 +247,14 @@ Explores player and team performance through an interactive football dashboard.
 <h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
-  Open to AI/ML, Data Science and Generative AI roles, and always happy to collaborate.<br>
-  <a href="mailto:gokulmani200429@gmail.com"><b>Say hello →</b></a>
+  Open to AI/ML, Data Science and Generative AI roles, and always happy to collaborate.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/gokul-m-0505a4279/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/gokulmani200429"><img src="https://img.shields.io/badge/LeetCode-0EA5E9?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <a href="https://gokulm29.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0369A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:gokulmani200429@gmail.com"><img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
