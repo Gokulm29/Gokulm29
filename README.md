@@ -1,299 +1,256 @@
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    GITHUB PROFILE README                       -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<!-- Responsive Pink Header Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=GOKUL%20M&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20GenAI%20Engineer&descSize=20&descAlignY=55&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=GOKUL%20M&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20GenAI%20Engineer&descSize=20&descAlignY=55&animation=fadeIn">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=GOKUL%20M&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20GenAI%20Engineer&descSize=20&descAlignY=55&animation=fadeIn" alt="Profile Banner"/>
-</picture>
-
-<!-- Introduction -->
-<h1 align="center">Hey there, I'm GOKUL M 👋</h1>
-
-<h3 align="center">
-  🤖 AI/ML Engineer | 🧠 Deep Learning | ✨ Generative AI
-</h3>
+<!-- Header -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0C4A6E,50:0369A1,100:38BDF8&height=230&section=header&text=GOKUL%20M&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20Generative%20AI&descSize=20&descAlignY=55&animation=fadeIn">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:0EA5E9,100:7DD3FC&height=230&section=header&text=GOKUL%20M&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20Generative%20AI&descSize=20&descAlignY=55&animation=fadeIn">
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:0EA5E9,100:7DD3FC&height=230&section=header&text=GOKUL%20M&fontSize=65&fontColor=ffffff&fontAlignY=35&desc=AI%20%7C%20ML%20%7C%20Generative%20AI&descSize=20&descAlignY=55&animation=fadeIn" alt="Gokul M: AI, ML and Generative AI">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Solutions;Exploring+Machine+Learning+%26+Deep+Learning;Developing+GenAI+%26+RAG+Applications;Turning+Ideas+Into+Real-World+Projects;Always+Learning+%7C+Always+Building" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Solutions;Machine+Learning+%7C+Deep+Learning;GenAI%2C+RAG+%26+Multi-Agent+Systems;Turning+Ideas+Into+Real-World+Projects" alt="Typing animation of focus areas">
   </a>
 </p>
 
-<!-- Profile Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gokulm29&label=PROFILE%20VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <a href="https://github.com/Gokulm29?tab=followers">
-    <img src="https://img.shields.io/github/followers/Gokulm29?label=Followers&style=for-the-badge&color=F8BBD0&labelColor=EF93C4" alt="Followers"/>
-  </a>
-  <img src="https://img.shields.io/github/stars/Gokulm29?label=Total%20Stars&style=for-the-badge&color=FF69B4&labelColor=EF93C4" alt="GitHub Stars"/>
+  <a href="https://gokulm29.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0369A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/gokul-m-0505a4279/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/gokulmani200429"><img src="https://img.shields.io/badge/LeetCode-0EA5E9?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
+  <a href="mailto:gokulmani200429@gmail.com"><img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Gokulm29&label=PROFILE%20VIEWS&color=0284C7&style=flat-square" alt="Profile views">
+  <a href="https://github.com/Gokulm29?tab=followers"><img src="https://img.shields.io/github/followers/Gokulm29?label=Followers&style=flat-square&color=38BDF8&labelColor=0369A1" alt="Followers"></a>
+  <img src="https://img.shields.io/github/stars/Gokulm29?label=Total%20Stars&style=flat-square&color=38BDF8&labelColor=0369A1" alt="Total stars">
+</p>
 
-<!-- About Me -->
-<h2 align="center">🌸 About Me</h2>
+---
 
-<table align="center" border="0">
+<h2 align="center">🧊 About Me</h2>
+
+<table align="center">
 <tr>
-<td width="65%" valign="middle">
+<td width="68%" valign="middle">
 
-### 👨‍💻 Who Am I?
+I'm a **B.Tech graduate in Artificial Intelligence & Data Science** who learns by building. I work on turning data and language models into usable, end-to-end applications.
 
-- 🎓 B.Tech Graduate in Artificial Intelligence & Data Science.
-- 🤖 Aspiring AI/ML Engineer passionate about intelligent systems.
-- 🧠 Interested in Machine Learning, Deep Learning & NLP.
-- ✨ Exploring Generative AI, RAG & Multi-Agent Systems.
-- 🔍 Building end-to-end AI applications and real-world solutions.
-- 🚀 Always experimenting with new technologies.
-- 💡 Believe in learning by building and improving every day.
-
-**My Goal:** To build impactful AI solutions that solve real-world problems.
+- 🧠 **Focus:** Machine Learning, Deep Learning and NLP
+- ✨ **Exploring:** Generative AI, RAG and Multi-Agent Systems
+- 🛠️ **Approach:** From raw data to a working, deployable app
+- 🎯 **Goal:** AI solutions that solve real-world problems
 
 </td>
+<td width="32%" align="center" valign="middle">
 
-<td width="35%" align="center" valign="middle">
+<img src="https://github.com/Gokulm29.png" width="190" alt="Gokul M">
 
-<img src="https://github.com/Gokulm29.png" width="200" alt="Gokul GitHub Avatar"/>
+<br><br>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Open%20To-Opportunities-EF93C4?style=for-the-badge" alt="Open to Opportunities"/>
+<img src="https://img.shields.io/badge/Open%20To-Opportunities-0284C7?style=for-the-badge" alt="Open to opportunities">
 
 </td>
 </tr>
 </table>
 
-<br/>
+```python
+class GokulM:
+    roles       = ["AI/ML Engineer", "Data Scientist", "Generative AI Engineer"]
+    core_stack  = ["Python", "SQL", "TensorFlow", "LangChain", "CrewAI"]
+    status      = "Open to full-time opportunities"
 
-<!-- Skills & Technologies -->
-<h2 align="center">🛠️ Skills & Technologies</h2>
+    def motto(self):
+        return "Learn by building. Improve every day."
+```
 
-<h3 align="center">💻 Programming Languages</h3>
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python&theme=light" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-</p>
+<h2 align="center">🚀 Featured Projects</h2>
 
-<h3 align="center">📊 Data Science & Machine Learning</h3>
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=numpy,sklearn&theme=light" alt="NumPy and Scikit-learn"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
-</p>
+### 📦 SupplyMind
+**Multi-agent supply chain system** · *Team project*
 
-<h3 align="center">🧠 Deep Learning</h3>
+Covers demand forecasting, stock monitoring, supplier quotes, purchase orders and three-way document verification.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,keras&theme=light" alt="TensorFlow and Keras"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/ANN-Artificial%20Neural%20Networks-EF93C4?style=for-the-badge" alt="ANN"/>
-  <img src="https://img.shields.io/badge/CNN-Convolutional%20Neural%20Networks-F8BBD0?style=for-the-badge" alt="CNN"/>
-  <img src="https://img.shields.io/badge/RNN-Recurrent%20Neural%20Networks-FF69B4?style=for-the-badge" alt="RNN"/>
-</p>
+`CrewAI` `LangChain` `Groq` `Streamlit`
 
-<h3 align="center">📝 NLP & Computer Vision</h3>
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NLTK-85C1E9?style=for-the-badge" alt="NLTK"/>
-  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-</p>
+### 🎓 Job Placement Prediction
+**End-to-end ML project**
 
-<h3 align="center">🤖 Generative AI & LLMs</h3>
+Compares three classifiers. The selected Random Forest scored **86.05% accuracy**, **90.32% F1** and **0.93 ROC-AUC**.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/CrewAI-EF93C4?style=for-the-badge" alt="CrewAI"/>
-  <img src="https://img.shields.io/badge/Groq%20API-F55036?style=for-the-badge" alt="Groq API"/>
-  <img src="https://img.shields.io/badge/RAG-FF69B4?style=for-the-badge" alt="RAG"/>
-  <img src="https://img.shields.io/badge/Embeddings-F8BBD0?style=for-the-badge" alt="Embeddings"/>
-  <img src="https://img.shields.io/badge/FAISS-4285F4?style=for-the-badge" alt="FAISS"/>
-  <img src="https://img.shields.io/badge/ChromaDB-FF69B4?style=for-the-badge" alt="ChromaDB"/>
-</p>
+`Scikit-learn` `Streamlit` `Joblib` `Docker`
 
-<h3 align="center">🚀 Deployment & MLOps</h3>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker&theme=light" alt="Docker"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Joblib-3776AB?style=for-the-badge" alt="Joblib"/>
-</p>
+### 🚚 Vehicle Routing Optimization
+**Genetic algorithm solution**
 
-<h3 align="center">⚙️ Tools & Platforms</h3>
+Optimizes delivery routes to reduce routing cost.
+
+`Python` `NumPy` `Pandas` `Matplotlib`
+
+</td>
+<td width="50%" valign="top">
+
+### ⚽ FIFA Analytics Dashboard
+**Interactive data visualization**
+
+Explores player and team performance through an interactive football dashboard.
+
+`Tableau`
+
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,jupyter,vscode&theme=light" alt="Development Tools"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+  <a href="https://github.com/Gokulm29?tab=repositories"><b>Explore all repositories →</b></a>
 </p>
 
-<br/>
+---
 
-<!-- GitHub Analytics -->
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<table align="center">
+<tr>
+<td><b>💻 Languages</b></td>
+<td>
+  <img src="https://img.shields.io/badge/Python-0369A1?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+</td>
+</tr>
+<tr>
+<td><b>📊 Data &amp; ML</b></td>
+<td>
+  <img src="https://img.shields.io/badge/NumPy-0369A1?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Pandas-0284C7?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/Scikit--learn-0EA5E9?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Matplotlib-0369A1?style=for-the-badge" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Seaborn-0284C7?style=for-the-badge" alt="Seaborn">
+</td>
+</tr>
+<tr>
+<td><b>🧠 Deep Learning</b></td>
+<td>
+  <img src="https://img.shields.io/badge/TensorFlow-0369A1?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Keras-0284C7?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
+  <img src="https://img.shields.io/badge/ANN-0EA5E9?style=for-the-badge" alt="ANN">
+  <img src="https://img.shields.io/badge/CNN-0369A1?style=for-the-badge" alt="CNN">
+  <img src="https://img.shields.io/badge/RNN-0284C7?style=for-the-badge" alt="RNN">
+</td>
+</tr>
+<tr>
+<td><b>👁️ NLP &amp; Vision</b></td>
+<td>
+  <img src="https://img.shields.io/badge/NLTK-0369A1?style=for-the-badge" alt="NLTK">
+  <img src="https://img.shields.io/badge/spaCy-0284C7?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy">
+  <img src="https://img.shields.io/badge/OpenCV-0EA5E9?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+</td>
+</tr>
+<tr>
+<td><b>🤖 GenAI &amp; LLMs</b></td>
+<td>
+  <img src="https://img.shields.io/badge/LangChain-0369A1?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/CrewAI-0284C7?style=for-the-badge" alt="CrewAI">
+  <img src="https://img.shields.io/badge/Groq%20API-0EA5E9?style=for-the-badge" alt="Groq API">
+  <img src="https://img.shields.io/badge/RAG-0369A1?style=for-the-badge" alt="RAG">
+  <img src="https://img.shields.io/badge/Embeddings-0284C7?style=for-the-badge" alt="Embeddings">
+  <img src="https://img.shields.io/badge/FAISS-0EA5E9?style=for-the-badge" alt="FAISS">
+  <img src="https://img.shields.io/badge/ChromaDB-0369A1?style=for-the-badge" alt="ChromaDB">
+</td>
+</tr>
+<tr>
+<td><b>🚀 Deploy &amp; MLOps</b></td>
+<td>
+  <img src="https://img.shields.io/badge/Docker-0369A1?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Streamlit-0284C7?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Joblib-0EA5E9?style=for-the-badge" alt="Joblib">
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Git, GitHub and VS Code">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jupyter-0369A1?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Google%20Colab-0284C7?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab">
+  <img src="https://img.shields.io/badge/Tableau-0EA5E9?style=for-the-badge" alt="Tableau">
+</p>
+
+---
+
 <h2 align="center">📈 GitHub Analytics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=9F6B8D&bg_color=ffffff" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&hide_border=true&title_color=EF93C4&text_color=9F6B8D&bg_color=ffffff" alt="Top Languages"/>
-</p>
-
-<br/>
-
-<!-- GitHub Streak -->
-<h3 align="center">🔥 GitHub Contribution Streak</h3>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Gokulm29&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=EF93C4&sideLabels=EF93C4&dates=9F6B8D&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak"/>
-</p>
-
-<br/>
-
-<!-- GitHub Activity Graph -->
-<!-- Contribution Activity -->
-<h2 align="center">📊 Contribution Activity</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gokulm29&theme=github-compact&hide_border=true&area=true&color=EF93C4&line=FF69B4&point=F8BBD0"
-    alt="Gokul's GitHub Activity Graph"
-    width="100%"
-  />
-</p>
-
-<!-- Contribution Snake -->
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Gokulm29/Gokulm29/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Gokulm29/Gokulm29/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/Gokulm29/Gokulm29/output/github-contribution-grid-snake.svg"
-      alt="GitHub Contribution Snake Animation"
-      width="100%"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&hide_border=true&title_color=38BDF8&icon_color=0EA5E9&text_color=BAE6FD&bg_color=0D1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&hide_border=true&title_color=0369A1&icon_color=0EA5E9&text_color=334155&bg_color=ffffff">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&hide_border=true&title_color=0369A1&icon_color=0EA5E9&text_color=334155&bg_color=ffffff" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&hide_border=true&title_color=38BDF8&text_color=BAE6FD&bg_color=0D1117">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&hide_border=true&title_color=0369A1&text_color=334155&bg_color=ffffff">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&hide_border=true&title_color=0369A1&text_color=334155&bg_color=ffffff" alt="Top languages">
   </picture>
 </p>
 
-<!--
-CONTRIBUTION SNAKE - GITHUB ACTION SETUP
-
-Create this separate file in your profile repository:
-
-.github/workflows/snake.yml
-
-Paste the following YAML into that file:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: Gokulm29
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake to Output Branch
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
-
-After creating the file:
-1. Commit and push the workflow.
-2. Open GitHub repository -> Actions.
-3. Select Generate Contribution Snake.
-4. Click Run workflow.
-5. Wait for the workflow to complete successfully.
-6. Verify that the output branch contains both SVG files.
-
--->
-
-<br/>
-
-<!-- Connect With Me -->
-<h2 align="center">🌐 Let's Connect!</h2>
-
 <p align="center">
-  <i>Let's collaborate, share ideas, and build something amazing together!</i>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Gokulm29&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=BAE6FD&currStreakNum=38BDF8&sideNums=38BDF8">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Gokulm29&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0369A1&sideLabels=0369A1&dates=475569&currStreakNum=0369A1&sideNums=0369A1">
+    <img width="75%" src="https://streak-stats.demolab.com?user=Gokulm29&theme=transparent&hide_border=true&ring=0EA5E9&fire=38BDF8&currStreakLabel=0369A1&sideLabels=0369A1&dates=475569&currStreakNum=0369A1&sideNums=0369A1" alt="GitHub streak">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gokul-m-0505a4279/">
-    <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://leetcode.com/gokulmani200429">
-    <img src="https://img.shields.io/badge/LeetCode-F8BBD0?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
-  <a href="https://gokulm29.github.io/My_Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:gokulmani200429@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gokulm29&bg_color=0D1117&color=7DD3FC&line=0EA5E9&point=7DD3FC&area=true&area_color=38BDF8&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gokulm29&bg_color=ffffff&color=0369A1&line=0EA5E9&point=7DD3FC&area=true&area_color=38BDF8&hide_border=true">
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gokulm29&bg_color=ffffff&color=0369A1&line=0EA5E9&point=7DD3FC&area=true&area_color=38BDF8&hide_border=true" alt="Contribution activity graph">
+  </picture>
 </p>
 
-<br/>
+<h3 align="center">🐍 Contribution Snake</h3>
 
-<!-- Developer Quote -->
-<h2 align="center">💭 Developer Quote</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Gokulm29/Gokulm29/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Gokulm29/Gokulm29/output/github-contribution-grid-snake.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/Gokulm29/Gokulm29/output/github-contribution-grid-snake.svg" alt="Contribution snake animation">
+  </picture>
+</p>
+
+---
+
+<h2 align="center">🤝 Let's Connect</h2>
+
+<p align="center">
+  Open to AI/ML, Data Science and Generative AI roles, and always happy to collaborate.<br>
+  <a href="mailto:gokulmani200429@gmail.com"><b>Say hello →</b></a>
+</p>
 
 <p align="center">
   <i>"Great things are built one line of code at a time."</i>
 </p>
-
-<br/>
-
-<!-- Pink Footer -->
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn"
-    width="100%"
-    alt="Pink Footer"
-  />
-</p>
-
-<h3 align="center">💗 Thanks for visiting my GitHub profile!</h3>
 
 <p align="center">
   <b>Keep Learning • Keep Building • Keep Innovating</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Made%20With-💗%20%26%20Code-FF69B4?style=for-the-badge" alt="Made with Love"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:0EA5E9,100:7DD3FC&height=120&section=footer&animation=fadeIn" alt="Footer wave">
 </p>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                         END OF README                          -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
