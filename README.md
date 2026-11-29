@@ -7,17 +7,12 @@
   </picture>
 </p>
 
+<h1 align="center">Hey there, I'm GOKUL M 👋</h1>
+
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Solutions;Machine+Learning+%7C+Deep+Learning;GenAI%2C+RAG+%26+Multi-Agent+Systems;Turning+Ideas+Into+Real-World+Projects" alt="Typing animation of focus areas">
   </a>
-</p>
-
-<p align="center">
-  <a href="https://gokulm29.github.io/My_Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0369A1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/gokul-m-0505a4279/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/gokulmani200429"><img src="https://img.shields.io/badge/LeetCode-0EA5E9?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <a href="mailto:gokulmani200429@gmail.com"><img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 <p align="center">
@@ -123,78 +118,128 @@ Explores player and team performance through an interactive football dashboard.
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
+<h3 align="center">Tools &amp; Technologies</h3>
+
 <table align="center">
 <tr>
-<td width="22%"><b>💻 Languages</b></td>
-<td>
-  <img src="https://img.shields.io/badge/Python-0369A1?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+<th width="260">Category</th>
+<th width="600">Technologies</th>
+</tr>
+<tr>
+<td><b>💻 Languages</b></td>
+<td align="center">
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/azuresqldatabase/azuresqldatabase-original.svg" width="48" height="48" alt="SQL" title="SQL">
 </td>
 </tr>
 <tr>
-<td width="22%"><b>📦 Libraries &amp; Frameworks</b></td>
-<td>
-  <img src="https://img.shields.io/badge/Pandas-0369A1?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/NumPy-0284C7?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Matplotlib-0EA5E9?style=for-the-badge" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Seaborn-0369A1?style=for-the-badge" alt="Seaborn">
-  <img src="https://img.shields.io/badge/Scikit--learn-0284C7?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
-  <img src="https://img.shields.io/badge/TensorFlow-0EA5E9?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/Keras-0369A1?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
+<td><b>📦 Libraries &amp; Frameworks</b></td>
+<td align="center">
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" title="Pandas">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" title="NumPy">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" title="Matplotlib">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/seaborn/seaborn-original.svg" width="48" height="48" alt="Seaborn" title="Seaborn">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn" title="Scikit-learn">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/tensorflow/tensorflow-original.svg" width="48" height="48" alt="TensorFlow" title="TensorFlow">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/keras/keras-original.svg" width="48" height="48" alt="Keras" title="Keras">
 </td>
 </tr>
 <tr>
-<td width="22%"><b>📊 Machine Learning &amp; MLOps</b></td>
-<td>
-  <img src="https://img.shields.io/badge/Regression-0369A1?style=for-the-badge" alt="Regression">
-  <img src="https://img.shields.io/badge/Classification-0284C7?style=for-the-badge" alt="Classification">
-  <img src="https://img.shields.io/badge/Clustering-0EA5E9?style=for-the-badge" alt="Clustering">
-  <img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis%20%28EDA%29-0369A1?style=for-the-badge" alt="Exploratory Data Analysis (EDA)">
-  <img src="https://img.shields.io/badge/Feature%20Engineering-0284C7?style=for-the-badge" alt="Feature Engineering">
-  <img src="https://img.shields.io/badge/Text%20Preprocessing-0EA5E9?style=for-the-badge" alt="Text Preprocessing">
-  <img src="https://img.shields.io/badge/Model%20Evaluation-0369A1?style=for-the-badge" alt="Model Evaluation">
-  <img src="https://img.shields.io/badge/Hyperparameter%20Tuning-0284C7?style=for-the-badge" alt="Hyperparameter Tuning">
-  <img src="https://img.shields.io/badge/Model%20Deployment-0EA5E9?style=for-the-badge" alt="Model Deployment">
-  <img src="https://img.shields.io/badge/Model%20Serialization-0369A1?style=for-the-badge" alt="Model Serialization">
+<td><b>🤖 Generative AI &amp; LLMs</b></td>
+<td align="center">
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.106.0/icons/langchain-color.svg" width="48" height="48" alt="LangChain" title="LangChain">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.106.0/icons/crewai-color.svg" width="48" height="48" alt="CrewAI" title="CrewAI">
+  &nbsp;&nbsp;
+  <img src="icons/groq.svg" width="48" height="48" alt="Groq" title="Groq">
 </td>
 </tr>
 <tr>
-<td width="22%"><b>🧠 Deep Learning</b></td>
-<td>
-  <img src="https://img.shields.io/badge/Convolutional%20Neural%20Networks%20%28CNN%29-0369A1?style=for-the-badge" alt="Convolutional Neural Networks (CNN)">
-  <img src="https://img.shields.io/badge/Recurrent%20Neural%20Networks%20%28RNN%29-0284C7?style=for-the-badge" alt="Recurrent Neural Networks (RNN)">
-  <img src="https://img.shields.io/badge/Artificial%20Neural%20Networks%20%28ANN%29-0EA5E9?style=for-the-badge" alt="Artificial Neural Networks (ANN)">
+<td><b>🚀 Deployment</b></td>
+<td align="center">
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" title="Streamlit">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/docker/docker-original.svg" width="48" height="48" alt="Docker" title="Docker">
 </td>
 </tr>
 <tr>
-<td width="22%"><b>🤖 Generative AI &amp; LLMs</b></td>
+<td><b>⚙️ Tools &amp; Platforms</b></td>
+<td align="center">
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/git/git-original.svg" width="48" height="48" alt="Git" title="Git">
+  &nbsp;&nbsp;
+  <img src="icons/github.svg" width="48" height="48" alt="GitHub" title="GitHub">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter Notebook" title="Jupyter Notebook">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/googlecolab/googlecolab-original.svg" width="48" height="48" alt="Google Colab" title="Google Colab">
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" title="VS Code">
+  &nbsp;&nbsp;
+  <img src="icons/tableau.svg" width="48" height="48" alt="Tableau" title="Tableau">
+</td>
+</tr>
+</table>
+
+<br>
+
+<h3 align="center">Concepts &amp; Other Skills</h3>
+
+<table align="center">
+<tr>
+<th width="260">Category</th>
+<th width="600">Skills</th>
+</tr>
+<tr>
+<td><b>📊 Machine Learning &amp; MLOps</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Retrieval--Augmented%20Generation%20%28RAG%29-0369A1?style=for-the-badge" alt="Retrieval-Augmented Generation (RAG)">
-  <img src="https://img.shields.io/badge/LangChain-0284C7?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/CrewAI-0EA5E9?style=for-the-badge" alt="CrewAI">
-  <img src="https://img.shields.io/badge/Groq%20API-0369A1?style=for-the-badge" alt="Groq API">
-  <img src="https://img.shields.io/badge/Embeddings-0284C7?style=for-the-badge" alt="Embeddings">
-  <img src="https://img.shields.io/badge/FAISS-0EA5E9?style=for-the-badge" alt="FAISS">
-  <img src="https://img.shields.io/badge/ChromaDB-0369A1?style=for-the-badge" alt="ChromaDB">
+<ul>
+<li>Regression</li>
+<li>Classification</li>
+<li>Clustering</li>
+<li>Exploratory Data Analysis (EDA)</li>
+<li>Feature Engineering</li>
+<li>Text Preprocessing</li>
+<li>Model Evaluation</li>
+<li>Hyperparameter Tuning</li>
+<li>Model Deployment</li>
+<li>Model Serialization</li>
+</ul>
 </td>
 </tr>
 <tr>
-<td width="22%"><b>🚀 Deployment</b></td>
+<td><b>🧠 Deep Learning</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Streamlit-0369A1?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Docker-0284C7?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Joblib-0EA5E9?style=for-the-badge" alt="Joblib">
+<ul>
+<li>Convolutional Neural Networks (CNN)</li>
+<li>Recurrent Neural Networks (RNN)</li>
+<li>Artificial Neural Networks (ANN)</li>
+</ul>
 </td>
 </tr>
 <tr>
-<td width="22%"><b>⚙️ Tools &amp; Platforms</b></td>
+<td><b>🤖 Generative AI &amp; LLMs</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Git-0369A1?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Jupyter%20Notebook-0EA5E9?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
-  <img src="https://img.shields.io/badge/Google%20Colab-0369A1?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab">
-  <img src="https://img.shields.io/badge/VS%20Code-0284C7?style=for-the-badge" alt="VS Code">
-  <img src="https://img.shields.io/badge/Tableau-0EA5E9?style=for-the-badge" alt="Tableau">
+<ul>
+<li>Retrieval-Augmented Generation (RAG)</li>
+<li>Embeddings</li>
+<li>FAISS</li>
+<li>ChromaDB</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><b>🚀 Deployment</b></td>
+<td>
+<ul>
+<li>Joblib</li>
+</ul>
 </td>
 </tr>
 </table>
@@ -204,16 +249,8 @@ Explores player and team performance through an interactive football dashboard.
 <h2 align="center">📈 GitHub Analytics</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&hide_border=true&title_color=38BDF8&icon_color=0EA5E9&text_color=BAE6FD&bg_color=0D1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&hide_border=true&title_color=0369A1&icon_color=0EA5E9&text_color=334155&bg_color=ffffff">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&hide_border=true&title_color=0369A1&icon_color=0EA5E9&text_color=334155&bg_color=ffffff" alt="GitHub stats">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&hide_border=true&title_color=38BDF8&text_color=BAE6FD&bg_color=0D1117">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&hide_border=true&title_color=0369A1&text_color=334155&bg_color=ffffff">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&hide_border=true&title_color=0369A1&text_color=334155&bg_color=ffffff" alt="Top languages">
-  </picture>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gokulm29&show_icons=true&icon_color=0EA5E9&line_height=20&hide_border=true&title_color=38BDF8&text_color=BAE6FD&bg_color=0D1117&card_width=450" alt="GitHub stats">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gokulm29&layout=compact&langs_count=6&hide_border=true&title_color=38BDF8&text_color=BAE6FD&bg_color=0D1117&card_width=450" alt="Top languages">
 </p>
 
 <p align="center">
