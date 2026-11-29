@@ -94,12 +94,14 @@ Compares three classifiers. The selected Random Forest scored **86.05% accuracy*
 <tr>
 <td width="50%" valign="top">
 
-### 🚚 Vehicle Routing Optimization
-**Genetic algorithm solution**
+### 📚 AI/ML Interview Assistant
+**RAG-based interview prep chatbot**
 
-Optimizes delivery routes to reduce routing cost.
+Answers technical questions using an interview-prep PDF, with chat and mock interview modes, Google or email login and saved chat history.
 
-`Python` `NumPy` `Pandas` `Matplotlib`
+`Groq` `FAISS` `Sentence Transformers` `MongoDB Atlas` `Streamlit`
+
+[**Live Demo →**](https://rag-ai-ml-interview-chatbot-27ffo56czmxcgwtezpunrx.streamlit.app/) &nbsp;|&nbsp; [**Code →**](https://github.com/Gokulm29/rag-ai-ml-interview-chatbot)
 
 </td>
 <td width="50%" valign="top">
