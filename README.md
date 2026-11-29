@@ -127,71 +127,79 @@ Explores player and team performance through an interactive football dashboard.
 
 <table align="center">
 <tr>
-<td><b>💻 Languages</b></td>
+<td width="22%"><b>💻 Languages</b></td>
 <td>
   <img src="https://img.shields.io/badge/Python-0369A1?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
 </td>
 </tr>
 <tr>
-<td><b>📊 Data &amp; ML</b></td>
+<td width="22%"><b>📦 Libraries &amp; Frameworks</b></td>
 <td>
-  <img src="https://img.shields.io/badge/NumPy-0369A1?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Pandas-0284C7?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/Scikit--learn-0EA5E9?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
-  <img src="https://img.shields.io/badge/Matplotlib-0369A1?style=for-the-badge" alt="Matplotlib">
-  <img src="https://img.shields.io/badge/Seaborn-0284C7?style=for-the-badge" alt="Seaborn">
+  <img src="https://img.shields.io/badge/Pandas-0369A1?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-0284C7?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Matplotlib-0EA5E9?style=for-the-badge" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Seaborn-0369A1?style=for-the-badge" alt="Seaborn">
+  <img src="https://img.shields.io/badge/Scikit--learn-0284C7?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/TensorFlow-0EA5E9?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Keras-0369A1?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
 </td>
 </tr>
 <tr>
-<td><b>🧠 Deep Learning</b></td>
+<td width="22%"><b>📊 Machine Learning &amp; MLOps</b></td>
 <td>
-  <img src="https://img.shields.io/badge/TensorFlow-0369A1?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/Keras-0284C7?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
-  <img src="https://img.shields.io/badge/ANN-0EA5E9?style=for-the-badge" alt="ANN">
-  <img src="https://img.shields.io/badge/CNN-0369A1?style=for-the-badge" alt="CNN">
-  <img src="https://img.shields.io/badge/RNN-0284C7?style=for-the-badge" alt="RNN">
+  <img src="https://img.shields.io/badge/Regression-0369A1?style=for-the-badge" alt="Regression">
+  <img src="https://img.shields.io/badge/Classification-0284C7?style=for-the-badge" alt="Classification">
+  <img src="https://img.shields.io/badge/Clustering-0EA5E9?style=for-the-badge" alt="Clustering">
+  <img src="https://img.shields.io/badge/Exploratory%20Data%20Analysis%20%28EDA%29-0369A1?style=for-the-badge" alt="Exploratory Data Analysis (EDA)">
+  <img src="https://img.shields.io/badge/Feature%20Engineering-0284C7?style=for-the-badge" alt="Feature Engineering">
+  <img src="https://img.shields.io/badge/Text%20Preprocessing-0EA5E9?style=for-the-badge" alt="Text Preprocessing">
+  <img src="https://img.shields.io/badge/Model%20Evaluation-0369A1?style=for-the-badge" alt="Model Evaluation">
+  <img src="https://img.shields.io/badge/Hyperparameter%20Tuning-0284C7?style=for-the-badge" alt="Hyperparameter Tuning">
+  <img src="https://img.shields.io/badge/Model%20Deployment-0EA5E9?style=for-the-badge" alt="Model Deployment">
+  <img src="https://img.shields.io/badge/Model%20Serialization-0369A1?style=for-the-badge" alt="Model Serialization">
 </td>
 </tr>
 <tr>
-<td><b>👁️ NLP &amp; Vision</b></td>
+<td width="22%"><b>🧠 Deep Learning</b></td>
 <td>
-  <img src="https://img.shields.io/badge/NLTK-0369A1?style=for-the-badge" alt="NLTK">
-  <img src="https://img.shields.io/badge/spaCy-0284C7?style=for-the-badge&logo=spacy&logoColor=white" alt="spaCy">
-  <img src="https://img.shields.io/badge/OpenCV-0EA5E9?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/Convolutional%20Neural%20Networks%20%28CNN%29-0369A1?style=for-the-badge" alt="Convolutional Neural Networks (CNN)">
+  <img src="https://img.shields.io/badge/Recurrent%20Neural%20Networks%20%28RNN%29-0284C7?style=for-the-badge" alt="Recurrent Neural Networks (RNN)">
+  <img src="https://img.shields.io/badge/Artificial%20Neural%20Networks%20%28ANN%29-0EA5E9?style=for-the-badge" alt="Artificial Neural Networks (ANN)">
 </td>
 </tr>
 <tr>
-<td><b>🤖 GenAI &amp; LLMs</b></td>
+<td width="22%"><b>🤖 Generative AI &amp; LLMs</b></td>
 <td>
-  <img src="https://img.shields.io/badge/LangChain-0369A1?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/CrewAI-0284C7?style=for-the-badge" alt="CrewAI">
-  <img src="https://img.shields.io/badge/Groq%20API-0EA5E9?style=for-the-badge" alt="Groq API">
-  <img src="https://img.shields.io/badge/RAG-0369A1?style=for-the-badge" alt="RAG">
+  <img src="https://img.shields.io/badge/Retrieval--Augmented%20Generation%20%28RAG%29-0369A1?style=for-the-badge" alt="Retrieval-Augmented Generation (RAG)">
+  <img src="https://img.shields.io/badge/LangChain-0284C7?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/CrewAI-0EA5E9?style=for-the-badge" alt="CrewAI">
+  <img src="https://img.shields.io/badge/Groq%20API-0369A1?style=for-the-badge" alt="Groq API">
   <img src="https://img.shields.io/badge/Embeddings-0284C7?style=for-the-badge" alt="Embeddings">
   <img src="https://img.shields.io/badge/FAISS-0EA5E9?style=for-the-badge" alt="FAISS">
   <img src="https://img.shields.io/badge/ChromaDB-0369A1?style=for-the-badge" alt="ChromaDB">
 </td>
 </tr>
 <tr>
-<td><b>🚀 Deploy &amp; MLOps</b></td>
+<td width="22%"><b>🚀 Deployment</b></td>
 <td>
-  <img src="https://img.shields.io/badge/Docker-0369A1?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Streamlit-0284C7?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Streamlit-0369A1?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Docker-0284C7?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Joblib-0EA5E9?style=for-the-badge" alt="Joblib">
 </td>
 </tr>
-</table>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Git, GitHub and VS Code">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Jupyter-0369A1?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Google%20Colab-0284C7?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab">
+<tr>
+<td width="22%"><b>⚙️ Tools &amp; Platforms</b></td>
+<td>
+  <img src="https://img.shields.io/badge/Git-0369A1?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-0284C7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Jupyter%20Notebook-0EA5E9?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook">
+  <img src="https://img.shields.io/badge/Google%20Colab-0369A1?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab">
+  <img src="https://img.shields.io/badge/VS%20Code-0284C7?style=for-the-badge" alt="VS Code">
   <img src="https://img.shields.io/badge/Tableau-0EA5E9?style=for-the-badge" alt="Tableau">
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
