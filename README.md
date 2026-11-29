@@ -159,14 +159,14 @@
 <br/>
 
 <!-- GitHub Activity Graph -->
-<h3 align="center">📊 Contribution Activity</h3>
+<h2 align="center">📊 Contribution Activity</h2>
 
 <p align="center">
   <a href="https://github.com/Gokulm29">
     <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=Gokulm29&bg_color=ffffff&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=F8BBD0&hide_border=true"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=Gokulm29&bg_color=0d1117&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true"
+      alt="Gokul's GitHub Activity Graph"
       width="95%"
-      alt="GitHub Activity Graph"
     />
   </a>
 </p>
