@@ -253,10 +253,10 @@ After creating the file:
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/gokul-m">
+  <a href="https://www.linkedin.com/in/gokul-m-0505a4279/">
     <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
+  <a href="https://leetcode.com/gokulmani200429">
     <img src="https://img.shields.io/badge/LeetCode-F8BBD0?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
   <a href="https://gokulm29.github.io/My_Portfolio/">
