@@ -164,13 +164,11 @@
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Gokulm29&theme=github-compact&hide_border=true&area=true&color=EF93C4&line=FF69B4&point=F8BBD0"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gokulm29&theme=github-compact&hide_border=true&area=true&color=EF93C4&line=FF69B4&point=F8BBD0"
     alt="Gokul's GitHub Activity Graph"
     width="100%"
   />
 </p>
-
-<br/>
 
 <!-- Contribution Snake -->
 <h2 align="center">🐍 Contribution Snake</h2>
